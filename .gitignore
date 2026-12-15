@@ -1,0 +1,18 @@
+# Temporary files
+*.tmp
+*.log
+
+# Power BI temporary and backup files
+*.pbix.autorecover
+*.pbix.backup
+
+# Windows files
+Thumbs.db
+Desktop.ini
+
+# VS Code settings
+.vscode/
+
+# Python cache (if used for data preparation)
+__pycache__/
+*.pyc
