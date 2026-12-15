@@ -262,6 +262,10 @@ Pharmacy-Intelligence-System/
 <img width="1787" height="871" alt="Supplier Reorder Analysis" src="https://github.com/user-attachments/assets/23b759fc-3d21-4305-8c78-7b45162238be" />
 
 
+### Model View
+<img width="1778" height="872" alt="Screenshot 2026-12-15 191255" src="https://github.com/user-attachments/assets/eff4c6bb-74c7-468e-ad1d-2a7a18c914c1" />
+
+
 ## Future Enhancements
 
 - Implement demand forecasting using machine learning.
